@@ -1,0 +1,87 @@
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+
+# FastAPI
+.env
+.env.local
+*.log
+
+# Node
+node_modules/
+.pnp
+.pnp.js
+
+# npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.lockb*
+package-lock.json
+yarn.lock
+
+# Frontend build
+frontend/dist/
+frontend/dist-ssr/
+frontend/.nuxt/
+frontend/.output/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Logs
+logs/
+*.log
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
